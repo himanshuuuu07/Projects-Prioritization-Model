@@ -1,0 +1,39 @@
+Project ID,Project Name,Budget (USD),Lead Time (Days),Supplier Risk,Strategic Importance,Cost Savings Potential,Priority
+P001,Vendor Consolidation,50000,30,High,High,Medium,High
+P002,New Supplier Onboard,20000,60,Medium,Medium,Low,Medium
+P003,Contract Renewal,10000,15,Low,Low,Low,Low
+P004,Bulk Purchase Deal,75000,45,Medium,High,High,High
+P005,Local Sourcing,30000,25,Low,Medium,Medium,Medium
+P006,Inventory Optimization,40000,35,High,High,High,High
+P007,Supplier Audit,15000,20,Medium,Medium,Medium,Medium
+P008,Emergency Procurement,60000,10,High,High,High,High
+P009,Supplier Evaluation,46858,40,High,High,Low,
+P010,Cost Reduction Initiative,95561,56,High,Medium,Medium,
+P011,Green Procurement,66437,39,Medium,High,Medium,
+P012,Technology Upgrade,32702,51,Medium,Medium,Low,
+P013,Global Sourcing,21751,50,Medium,High,Low,
+P014,Compliance Check,78634,17,High,Medium,Low,
+P015,Warehouse Expansion,87941,46,Medium,Medium,Medium,
+P016,Reverse Auction,57502,21,High,High,Medium,
+P017,Supplier Training,31533,57,High,Low,High,
+P018,Risk Mitigation Plan,84031,55,Low,Medium,High,
+P019,Contract Negotiation,77342,10,High,High,Low,
+P020,Market Analysis,39070,11,Medium,High,High,
+P021,Demand Forecasting,19081,34,Medium,Medium,High,
+P022,Quality Improvement,55292,41,High,High,High,
+P023,Sustainability Program,18882,58,High,High,Low,
+P024,Vendor Performance Review,75720,51,Low,Low,High,
+P025,Procurement Automation,22382,23,Low,High,High,
+P026,Strategic Partnership,22572,44,Medium,Medium,Medium,
+P027,Outsourcing Evaluation,48617,48,High,Low,Medium,
+P028,Inventory Replenishment,15699,35,Medium,Medium,Low,
+P029,Supplier Diversification,70582,10,Low,High,High,
+P030,E-Procurement Implementation,69950,36,Low,High,Low,
+P031,Spend Analysis,12623,18,Medium,Low,Medium,
+P032,Logistics Optimization,57063,40,High,Medium,Low,
+P033,Supplier Relationship Management,53444,12,Medium,High,High,
+P034,Procurement Policy Update,24659,23,Low,Low,High,
+P035,Benchmarking Study,36081,55,Medium,Low,Medium,
+P036,Supplier Incentive Program,27464,23,High,Low,Medium,
+P037,Alternative Sourcing,70122,13,Low,High,Low,
+P038,Procurement Dashboard Development,77430,18,Medium,Low,High,
